@@ -32,8 +32,9 @@ class PrintFriendlyLoader(BaseLoader):
     `Document`.
 
     Setup:
-        Install the package and get a free API key (100 documents a month) at
-        https://www.printfriendly.com/me/api-key, then set it:
+        Install the package and get an API key at
+        https://www.printfriendly.com/me/api-key (every plan starts with a
+        14-day free trial), then set it:
 
         ```bash
         pip install -U langchain-printfriendly
@@ -73,8 +74,9 @@ class PrintFriendlyLoader(BaseLoader):
         docs = [doc async for doc in loader.alazy_load()]
         ```
 
-    Pages are read one at a time and in the order given. A free key allows 10
-    requests a minute; when the API answers 429 the loader waits for the time
+    Pages are read one at a time and in the order given. A key allows 120
+    requests a minute (10 on the Free plan, which ends on January 15, 2027);
+    when the API answers 429 the loader waits for the time
     in ``Retry-After`` and tries again, up to ``max_retries`` times.
 
     Only a successful read counts as a document on your plan. Failed reads are

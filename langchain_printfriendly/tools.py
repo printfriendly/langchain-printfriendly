@@ -44,7 +44,7 @@ class PrintFriendlyReadPage(BaseTool):
     Setup:
         ```bash
         pip install -U langchain-printfriendly
-        export PRINTFRIENDLY_API_KEY="..."   # free key: printfriendly.com/me/api-key
+        export PRINTFRIENDLY_API_KEY="..."   # key: printfriendly.com/me/api-key
         ```
 
     Instantiate:
